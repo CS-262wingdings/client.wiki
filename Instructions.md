@@ -13,6 +13,6 @@ This question must be something that can be answered by naming someone in the ci
 | Who is most likely to suddenly sell all their belongings to charity and become a monk in Nepal? |
 | Which person deserves to win the lottery? |
 
-Once each vote is cast, the last player in the circle gets a different prompt: which person got the most votes? For each person that voted for their answer, they get a point.
+Once each vote is cast, the last player in the circle gets a different prompt: which person got the most votes? For each player that voted for their answer, they get a point.
 
 A graph is shown to the last player of who has the most points. Once the last player is ready, he or she gets to choose the next question. Pass to the left, and the game continues.
