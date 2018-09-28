@@ -1,5 +1,10 @@
-**Pigeon Poll**
+ ***For groups of 3 or more people who want to play something casual:***
+ 
+ Using just one device,
+ Pigeon Poll is a party game
+ that is socially engaging, intuitive,
+ and requires little setup.
+ 
+As a player, you are tasked with gauging the opinion of your opponents using body language, inside knowledge, and reverse psychology. Do you know your friends better than they know themselves?
 
-For groups of 3 or more people who want to play something casual. Pigeon Poll is a party game that is socially engaging, intuitive, and requires little setup (unlike traditional board games, which require large rulebooks). Pigeon Poll only needs one device and a few friends.
-
-**[how to play](https://github.com/CS-262wingdings/client/wiki/Instructions)**
+ ***[Rules](https://github.com/CS-262wingdings/client/wiki/Instructions)***
