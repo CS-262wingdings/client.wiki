@@ -1,4 +1,4 @@
-How to play:
+***How to play:***
 
 All players get in a circle. For the best experience, play with 4 or more friends.
 
